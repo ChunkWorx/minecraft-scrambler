@@ -2,7 +2,7 @@
 
 Writes the mesh (the received project, its red bodywork made dyeable), the profile, the lang file,
 the chassis recipe and its unlock, and sounds.json, through the shared bike writer
-(minecraft mods/tools/bbgen/bike.py). Everything it writes is committed; this script is the source of
+(chunkworx/tools/bbgen/bike.py). Everything it writes is committed; this script is the source of
 truth for those files. Every number below is read off the model (devtools/art/reference/SOURCES.md
 says where): the wheels' axles, the steering head's line, the seat's top.
 
@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT.parent / "tools/bbgen"))
-import bike  # noqa: E402  (the shared writer: minecraft mods/tools/bbgen)
+import bike  # noqa: E402  (the shared writer: chunkworx/tools/bbgen)
 
 # The steering head: the head tube is a cube along +Z turned -116 degrees about X, so the steering
 # axis runs along that cube, raked 26 degrees back from upright, through the steering group's pivot.

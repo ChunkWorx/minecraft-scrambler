@@ -43,7 +43,7 @@ documented there. By Chunkworks, AGPL-3.0-or-later.
 
 `devtools/art/reference/dirtbike.bbmodel` is the model as received, byte for byte
 (`devtools/art/reference/SOURCES.md`). `devtools/art/build.py` writes every game file from it through
-the shared writer `minecraft mods/tools/bbgen/bike.py`:
+the shared writer `chunkworx/tools/bbgen/bike.py`:
 
 - the mesh, `assets/scrambler/vanillawheels/mesh/scrambler.bbmodel`: the received project with the
   red bodywork's texture turned grey (`tools/bbgen/paint.py`), its lightness kept as a share of the
@@ -56,7 +56,7 @@ the shared writer `minecraft mods/tools/bbgen/bike.py`:
 - the chassis recipe and its unlock, the lang file, `sounds.json`.
 
 `build.py sounds` cuts the engine loop from a CC0 recording (`devtools/art/sounds/SOURCES.md`) with
-`minecraft mods/tools/sound/cutlib.py`. Run both and commit what they write.
+`chunkworx/tools/sound/cutlib.py`. Run both and commit what they write.
 
 ## Verification
 
